@@ -1,0 +1,72 @@
+============================================================================
+  RetailMart V3 Analytics — JSON Export
+  Database: accio_retailmart_26
+  Output: ./06_dashboard/data
+  Started: Thu Jun 18 22:33:23 IST 2026
+============================================================================
+  ✓ Database connection verified
+
+Exporting JSON data...
+
+[1/10] Executive...
+  ✓ executive_summary.json (     370 bytes, 27ms)
+[2/10] Sales...
+  ✓ monthly_trend.json (    8751 bytes, 21ms)
+  ✓ recent_trend.json (    5932 bytes, 276ms)
+  ✓ dayofweek.json (    1155 bytes, 111ms)
+  ✓ payment_mode.json (    1623 bytes, 120ms)
+  ✓ quarterly_sales.json (    1637 bytes, 79ms)
+  ✓ weekend_weekday.json (     305 bytes, 105ms)
+  ✓ order_status.json (    1223 bytes, 36ms)
+[3/10] Customers...
+  ✓ top_customers.json ( 11101899 bytes, 168ms)
+  ✓ clv_tiers.json (     737 bytes, 25ms)
+  ✓ rfm_segments.json (    2011 bytes, 27ms)
+  ✓ churn_risk.json ( 6679656 bytes, 168ms)
+  ✓ registration_trends.json (    5081 bytes, 33ms)
+  ✓ geography.json (   13745 bytes, 29ms)
+  ✓ loyalty_overview.json (     700 bytes, 136ms)
+[4/10] Products...
+  ✓ top_products.json ( 1415436 bytes, 37ms)
+  ✓ category_performance.json (    1773 bytes, 310ms)
+  ✓ brand_performance.json (   22045 bytes, 31ms)
+  ✓ abc_analysis.json (  105048 bytes, 20ms)
+  ✓ inventory_status.json (     298 bytes, 2817ms)
+[5/10] Stores...
+  ✓ top_stores.json (   56771 bytes, 22ms)
+  ✓ regional_performance.json (    3944 bytes, 16ms)
+  ✓ store_inventory.json (   38836 bytes, 156ms)
+  ✓ employee_distribution.json (   33634 bytes, 24ms)
+[6/10] Operations...
+  ✓ operations_summary.json (     399 bytes, 16ms)
+  ✓ delivery_performance.json (    3669 bytes, 51ms)
+  ✓ courier_comparison.json (     502 bytes, 34ms)
+  ✓ return_analysis.json (     942 bytes, 321ms)
+  ✓ pending_shipments.json ( 12296556 bytes, 255ms)
+  ✓ support_overview.json (  230294 bytes, 37ms)
+  ✓ call_center.json (    1850 bytes, 36ms)
+[7/10] Marketing...
+  ✓ marketing_summary.json (     372 bytes, 14ms)
+  ✓ campaign_performance.json (   72970 bytes, 182ms)
+  ✓ channel_performance.json (     644 bytes, 19ms)
+  ✓ email_engagement.json (   82516 bytes, 19ms)
+  ✓ web_analytics.json (   42284 bytes, 3306ms)
+[8/10] Finance & HR...
+  ✓ finance_summary.json (    2887 bytes, 35ms)
+  ✓ hr_overview.json (   59577 bytes, 281ms)
+  ✓ payroll_summary.json (    3984 bytes, 37ms)
+[9/10] Audit & Compliance...
+  ✓ audit_overview.json (  601428 bytes, 67ms)
+  ✓ api_performance.json (    4631 bytes, 61ms)
+[10/10] Supply Chain & Manufacturing...
+  ✓ supply_chain.json (   13079 bytes, 38ms)
+  ✓ manufacturing.json (  549662 bytes, 43ms)
+[Bonus] Alerts...
+  ✓ alerts.json ( 23823127 bytes, 2608ms)
+
+============================================================================
+  Export Complete!
+  Files:       45 JSON files exported
+  Total Size:  60M
+  Finished: Thu Jun 18 22:33:36 IST 2026
+============================================================================
